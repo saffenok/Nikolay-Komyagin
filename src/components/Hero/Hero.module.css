@@ -1,0 +1,54 @@
+.hero {
+    display: flex;
+    height: 100vh;
+}
+
+.mainCard {
+    position: relative;
+    flex-basis: 60%;
+    flex-shrink: 0;
+}
+
+.banner {
+    height: 100%;
+    width: 100%;
+    object-fit: cover; 
+}
+
+.content {
+    padding: 4vh;
+}
+
+.date {
+    position: absolute;
+    top: 2vh;
+    color: var(--color-accent);
+}
+
+.headHero {
+    position: absolute;
+    top: 25vh;
+    color: var(--color-back);
+}
+
+.pretitle {
+    position: absolute;
+    top: 35vh;
+    max-width: 40%;
+    color: var(--color-accent);
+}
+
+
+.cardsWrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.textCard {
+    padding: 8vh;
+}
+
+.descr {
+    margin-bottom: 4vh;
+}
