@@ -25,7 +25,7 @@
     color: var(--color-accent);
 }
 
-.headHero {
+.hero__head {
     position: absolute;
     top: 25vh;
     color: var(--color-back);

@@ -7,7 +7,7 @@ export default function Hero({ mainImage, date, name, pretitle, descr, secondary
         <img className={styles.banner} src={mainImage} alt={name} />
         <div className={styles.content}>
           <p className={styles.date}>{date}</p>
-          <h1 className={`${styles.headHero} head`}>{name}</h1>
+          <h1 className={`${styles.hero__head} head`}>{name}</h1>
           <p className={styles.pretitle}>{pretitle}</p>
         </div>
       </div>

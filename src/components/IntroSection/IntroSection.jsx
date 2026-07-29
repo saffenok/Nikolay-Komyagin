@@ -6,7 +6,7 @@ import kolyaSerious from '../../assets/images/kolya_serious.jpeg'
 
 export default function IntroSection() {
     return (
-        <section className={styles.wrapper}>
+        <section className={styles.introSection__wrapper}>
             <Header />
             <Hero
                 mainImage={kolyaLaugh}
