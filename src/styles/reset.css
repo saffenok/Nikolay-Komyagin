@@ -1,8 +1,6 @@
-ul,
-ol {
+body {
     margin: 0;
     padding: 0;
-    list-style: none;
 }
 
 h1,
@@ -13,6 +11,20 @@ p {
     display: block;
     margin: 0;
     padding: 0;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+button {
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
 }
 
 *,

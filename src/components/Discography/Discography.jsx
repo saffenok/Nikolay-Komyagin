@@ -11,12 +11,12 @@ export default function Discography() {
   );
 
   return (
-    <section className={styles.discography}>
-      <div className={styles.head__wrapper}>
+    <section className={`${styles.discography} section`}>
+      <div className={`${styles.head__wrapper_discography} head__wrapper`}>
         <h2 className={`${styles.discography__head} head`}>
           Дискография
         </h2>
-        <a className={`${styles.discography__btn} btn`} href="">Слушать все</a>
+        <a className={`${styles.discography__btn} btn`} href="" target="_blank">Слушать все</a>
       </div>
 
       <div className={styles.albums__wrapper}>
@@ -31,7 +31,6 @@ export default function Discography() {
             <AlbumCard key={album.id} album={album} />
           )}
         </div>
-
       </div>
     </section>
   );

@@ -1,0 +1,15 @@
+.videocard {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.videocard__img {
+    margin-bottom: 10px;
+}
+
+.videocard__year {
+    margin-bottom: 20px;
+}

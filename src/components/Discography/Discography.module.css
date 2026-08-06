@@ -1,11 +1,5 @@
 .discography {
-    max-width: calc(100% / 3);
-}
-
-.head__wrapper {
-    display: flex;
-    justify-content: space-between;
-    margin-bottom: 30px;
+    max-width: 33.3%;
 }
 
 .albums__wrapper {
