@@ -1,12 +1,12 @@
-import rodnayaZemlya from '../assets/images/rodnaya-zemlya.jpeg'
-import grozdyaGneva from '../assets/images/grozdya-gneva.jpeg'
-import chuvstvaAnny from '../assets/images/chuvstva-anny.jpeg'
-import novoeNovoe from '../assets/images/novoe-novoe.jpg'
-import zovOzera from '../assets/images/zov-ozera.jpg'
-import yablonnyjSad from '../assets/images/yablonnyj-sad.jpeg'
-import takZakalyalasStal from '../assets/images/tak-zakalyalas-stal.jpg'
-import paskha from '../assets/images/paskha.jpg'
-import docheri from '../assets/images/docheri.jpg'
+import rodnayaZemlya from '../assets/images/cover_rodnaya-zemlya.jpeg'
+import grozdyaGneva from '../assets/images/cover_grozdya-gneva.jpeg'
+import chuvstvaAnny from '../assets/images/cover_chuvstva-anny.jpeg'
+import novoeNovoe from '../assets/images/cover_novoe-novoe.jpg'
+import zovOzera from '../assets/images/cover_zov-ozera.jpg'
+import yablonnyjSad from '../assets/images/cover_yablonnyj-sad.jpeg'
+import takZakalyalasStal from '../assets/images/cover_tak-zakalyalas-stal.jpg'
+import paskha from '../assets/images/cover_paskha.jpg'
+import docheri from '../assets/images/cover_docheri.jpg'
 
 export const albums = [
     {

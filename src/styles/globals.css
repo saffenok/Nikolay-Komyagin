@@ -1,37 +1,113 @@
 :root {
-    --color-back: #101010;
-    --color-accent: #810412;
+    --color-back: #151515;
+    --color-accent: #A61C2E;
     --color-text: #D2D2D2;
 }
 
+@font-face {
+    font-family: 'Manrope';
+    src: url('../assets/fonts/Manrope-Regular.woff2') format('woff2'),
+        url('../assets/fonts/Manrope-Regular.woff') format('woff'),
+        url('../assets/fonts/Manrope-Regular.ttf') format('ttf');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('../assets/fonts/Manrope-Medium.woff2') format('woff2'),
+        url('../assets/fonts/Manrope-Medium.woff') format('woff'),
+        url('../assets/fonts/Manrope-Medium.ttf') format('ttf');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('../assets/fonts/Manrope-SemiBold.woff2') format('woff2'),
+        url('../assets/fonts/Manrope-SemiBold.woff') format('woff'),
+        url('../assets/fonts/Manrope-SemiBold.ttf') format('ttf');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
 html {
-    box-sizing: border-box;   
+    box-sizing: border-box;
+    font-size: 16px; 
 }
 
 body {
     position: relative;
-    min-width: 360px;
+    min-width: 320px;
     background-color: var(--color-back);
+    font-family: "Manrope", "Inter", sans-serif;
+    font-style: normal;
+    font-size: 1.125rem; /* 18px */
+    font-weight: 400;
+    line-height: 1.5;
     color: var(--color-text);
 }
 
+.container {
+    margin: 0 auto;
+    max-width: 1920px;
+    width: 100%;
+    padding-inline: 2rem;
+}
+
 .section {
-    padding: 30px 20px;
+    padding-block: 3rem;
 }
 
-.head {
-    text-transform: uppercase;
-    color: var(--color-accent);
-}
-
-.btn {
-    text-transform: uppercase;
-    color: var(--color-accent);
+.subsection {
+    padding-bottom: 2rem;
 }
 
 .head__wrapper {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 30px;
+    margin-bottom: 1.5rem;
+}
+
+.head {
+    font-size: 2.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    line-height: 1.1;
+    color: var(--color-accent);
+}
+
+.btn {
+    font-size: 1.25rem;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    transition: all .4s ease;
+}
+
+.btn:hover {
+    color: #C22538;
+}
+
+
+@media (max-width: 1024px) {
+    html {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 550px) {
+    html {
+        font-size: 12px;
+    }
+
+    .head__wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
 }

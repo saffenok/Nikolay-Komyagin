@@ -1,5 +1,20 @@
-.introSection__wrapper {
-    display: flex;
-    height: 100vh;
-    margin-bottom: 20px;
+.introSection {
+    height: 100dvh;
+}
+
+.introSection__container {
+    display: grid;
+    grid-template-columns: 1fr 8fr;
+    padding-right: 0;
+}
+
+@media (max-width: 550px) {
+    .introSection {
+        position: relative;
+    }
+
+    .introSection__container {
+        grid-template-columns: 1fr;
+        padding-left: 0;
+    }
 }

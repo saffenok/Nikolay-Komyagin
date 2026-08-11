@@ -1,0 +1,30 @@
+.discography {
+    
+}
+
+.albums__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.albums__row {
+    display: grid;
+    justify-items: center;
+}
+
+.ep {
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+}
+
+.album {
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 20px;
+}
+
+.divider {
+    width: 90%;
+    height: 1px;
+    background-color: #8D8E8E;
+}

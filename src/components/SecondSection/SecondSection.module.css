@@ -1,0 +1,10 @@
+.secondSection__container {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+@media (max-width: 800px) {
+    .secondSection__container {
+        grid-template-columns: 1fr;
+    }
+}

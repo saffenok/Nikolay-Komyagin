@@ -1,0 +1,89 @@
+.hero {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    height: 100dvh;
+}
+
+.mainCard {
+    height: 100dvh;
+    position: relative;
+    grid-column: 1/4;
+    grid-row: 1/4;
+}
+
+.banner {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.date {
+    position: absolute;
+    top: 3rem;
+    left: 1.5rem;
+    font-size: 1.75rem;
+    font-weight: 500;
+    color: var(--color-accent);
+    text-shadow: 0 0 40px rgba(0, 0, 0, 0.9);
+}
+
+.hero__head {
+    position: absolute;
+    top: 7rem;
+    left: 1.5rem;
+    font-size: 4rem;
+    color: var(--color-back);
+    text-shadow: 0 0 30px rgba(166, 28, 46, 0.3);
+}
+
+.pretitle {
+    position: absolute;
+    top: 16rem;
+    left: 1.5rem;
+    max-width: 30%;
+    font-size: 1.5rem;
+    color: var(--color-accent);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.7);
+}
+
+.textCard {
+    grid-column: 4/6;
+    grid-row: 1/2;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    padding: 1rem 2rem;
+}
+
+.imgCard {
+    grid-column: 4/6;
+    grid-row: 2/4;
+}
+
+@media (max-width: 1024px) {
+    .textCard,
+    .imgCard {
+        display: none;
+    }
+
+    .mainCard {
+        grid-column: 1/6;
+    }
+}
+
+@media (max-width: 550px) {
+    .date {
+        top: 7rem;
+    }
+
+    .hero__head {
+        top: 10rem;
+    }
+
+    .pretitle {
+        top: 20rem;
+        max-width: 40%;
+    }
+}
